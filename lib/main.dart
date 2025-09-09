@@ -43,7 +43,7 @@ class _HomeMaterialState extends State<HomeMaterial> {
     try {
       final res = await http.get(
         Uri.parse(
-          'http://api.hgbrasil.com/finance/quotations?key=327d54d2',
+          'http://api.hgbrasil.com/finance/quotations?key=<sua_key>',
         ),
       );
 
